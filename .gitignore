@@ -458,3 +458,11 @@ FodyWeavers.xsd
 
 # debug information files
 *.dwo
+
+# Filters and such
+*.slnx
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.h
