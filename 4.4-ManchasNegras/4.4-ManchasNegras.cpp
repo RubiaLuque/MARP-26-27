@@ -30,7 +30,7 @@ private:
 
     const vector<pair<int, int>> dirs = { {0,-1}, {-1, 0}, {1, 0}, {0, 1} }; //Posibles direcciones
 
-    //O(F+C)
+    //O(F*C + 4*F*C)
     int dfs(vector<string> const& bitmap, int i, int j) {
         visit[i][j] = true;
         int tam = 1;
@@ -58,11 +58,11 @@ private:
     }
 
 public:
-    //O(F*C + F + C)
+    //O(F*C)
     ManchasNegras(vector<string> const& bitmap) : F(bitmap.size()), C(bitmap[0].size()), visit(F, vector<bool>(C, false)), 
         maxMancha(0), numManchas(0) {
 
-        //O(F + C)
+        //O(F*C)
         for (int i = 0; i < F; ++i) {
             for (int j = 0; j < C; ++j) {
 
